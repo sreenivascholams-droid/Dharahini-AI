@@ -1,0 +1,11 @@
+{
+  "name": "Remix Remix DHARSHINI AI ASSISTANT",
+  "description": "Personal Productivity + CRM + Voice AI + Business Automation combining Calendar, Tasks, Leads, Insurance, Loans, Real Estate, WhatsApp, Calls, Email, and AI Sales Coach.",
+  "requestFramePermissions": [
+    "microphone",
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
